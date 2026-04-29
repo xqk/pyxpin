@@ -1,0 +1,15 @@
+.idea/**
+.vscode/**
+pyxpin/__pycache__/**
+pyxpin/data/**
+data/
+build/**
+dist/**
+pyxpin.egg-info/**
+test.py
+cred_root/**
+pyxpin/cred_root/**
+venv/*
+.venv/*
+.env
+*.pyc
